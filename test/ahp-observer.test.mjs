@@ -2422,7 +2422,7 @@ test('package exposes the observer and schema while pinning the exact AHP and ws
   ]);
   assert.equal(pkg.engines.node, '>=18.0.0');
   assert.equal(pkg.dependencies['@microsoft/agent-host-protocol'], '0.8.0');
-  assert.equal(pkg.dependencies.ws, '8.21.3');
+  assert.equal(pkg.dependencies.ws, '8.23.0');
   assert.equal(pkg.exports['./adapters/ahp'], './src/adapters/ahp-observer.mjs');
   assert.equal(pkg.exports['./schema/ahp-observation.v1.json'], './schema/ahp-observation.v1.json');
   assert.equal(pkg.exports['./internal/trusted-sha256-reference'], undefined);
