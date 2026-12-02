@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Pin the AHP observer's `ws` dependency to 8.23.0 for GHSA-37g9-w4hg-h9qr and add bounded loopback automatic-pong backpressure regression coverage. Node 18 support and observer-only authority remain unchanged. This source fix does not update the previously published 0.4.2 package; a separately approved release is still required.
 - Add opt-in shadow observation for generic tool proposals, with a JavaScript adapter, a Python source example, and shared hash fixtures.
 - Add the opt-in `observeMcpToolCall` projection for decoded MCP `tools/call` requests. It is passive local evidence only: the host owns the SDK transport, dispatch, authentication, and any enforcement decision.
 
